@@ -1,5 +1,9 @@
 on:
   workflow_call:
+    secrets:
+      SEMGREP_APP_TOKEN:
+        description: Semgrep App token for code and dependency scans
+        required: false
 
 jobs:
   pr-check:
